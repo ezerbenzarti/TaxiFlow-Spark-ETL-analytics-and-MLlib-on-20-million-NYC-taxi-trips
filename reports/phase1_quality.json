@@ -1,0 +1,132 @@
+{
+  "contract": [
+    {
+      "file": "yellow_tripdata_2024-01.parquet",
+      "rows": 2964624,
+      "contract_ok": true,
+      "differences": []
+    },
+    {
+      "file": "yellow_tripdata_2024-02.parquet",
+      "rows": 3007526,
+      "contract_ok": true,
+      "differences": []
+    },
+    {
+      "file": "yellow_tripdata_2024-03.parquet",
+      "rows": 3582628,
+      "contract_ok": true,
+      "differences": []
+    },
+    {
+      "file": "yellow_tripdata_2024-04.parquet",
+      "rows": 3514289,
+      "contract_ok": true,
+      "differences": []
+    },
+    {
+      "file": "yellow_tripdata_2024-05.parquet",
+      "rows": 3723833,
+      "contract_ok": true,
+      "differences": []
+    },
+    {
+      "file": "yellow_tripdata_2024-06.parquet",
+      "rows": 3539193,
+      "contract_ok": true,
+      "differences": []
+    }
+  ],
+  "rows_raw": 20332093,
+  "rows_clean": 19467385,
+  "expected_clean": 19467385,
+  "readback_matches": true,
+  "rule_violations": {
+    "pickup_outside_file_month": 149,
+    "non_positive_duration": 6177,
+    "duration_over_6h": 11349,
+    "bad_distance": 365047,
+    "bad_fare": 324095,
+    "negative_total": 257431,
+    "implausible_speed": 6715,
+    "unknown_zone": 208872
+  },
+  "invalid_total": 864707,
+  "rule_descriptions": {
+    "pickup_outside_file_month": "pickup month differs from the file's month",
+    "non_positive_duration": "dropoff at or before pickup",
+    "duration_over_6h": "trip longer than 6 hours (meter left running)",
+    "bad_distance": "distance <= 0 or > 100 miles",
+    "bad_fare": "fare <= 0 (refunds, voids) or > 1000 USD",
+    "negative_total": "total amount < 0",
+    "implausible_speed": "average speed > 80 mph",
+    "unknown_zone": "pickup or dropoff zone 264/265 (unknown / outside NYC)"
+  },
+  "exact_duplicates_raw": 1,
+  "nulls": {
+    "null_passenger_count": 1975985,
+    "null_RatecodeID": 1975985,
+    "null_store_and_fwd_flag": 1975985,
+    "null_congestion_surcharge": 1975985,
+    "null_Airport_fee": 1975985
+  },
+  "per_month": {
+    "2024-01": {
+      "rows": 2964624,
+      "valid": 2838886
+    },
+    "2024-02": {
+      "rows": 3007526,
+      "valid": 2873164
+    },
+    "2024-03": {
+      "rows": 3582628,
+      "valid": 3405781
+    },
+    "2024-04": {
+      "rows": 3514289,
+      "valid": 3379520
+    },
+    "2024-05": {
+      "rows": 3723833,
+      "valid": 3578922
+    },
+    "2024-06": {
+      "rows": 3539193,
+      "valid": 3391113
+    }
+  },
+  "valid_profile": {
+    "dur_p50_p95": [
+      12.616666666666667,
+      41.7
+    ],
+    "dist_p50_p95": [
+      1.79,
+      13.0
+    ],
+    "fare_p50_p95": [
+      13.5,
+      58.3
+    ],
+    "avg_passengers": 1.3319965219112522,
+    "first_pickup": "2024-01-01 00:00:00",
+    "last_pickup": "2024-06-30 23:59:57"
+  },
+  "payment_types_valid": {
+    "3": 68808,
+    "1": 14832684,
+    "2": 2618610,
+    "4": 162023,
+    "0": 1785261
+  },
+  "timings_s": {
+    "contract": 0.25,
+    "load_and_flag": 26.64,
+    "profiling": 47.25,
+    "write_clean": 107.89,
+    "write_rejected_sample": 6.05,
+    "readback_check": 0.79
+  },
+  "spark_version": "4.0.1"
+}

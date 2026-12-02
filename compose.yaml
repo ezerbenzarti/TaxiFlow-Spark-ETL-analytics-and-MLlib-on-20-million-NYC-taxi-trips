@@ -1,0 +1,15 @@
+name: taxiflow
+
+services:
+  spark:
+    build: .
+    image: taxiflow-spark:1.0
+    working_dir: /workspace
+    volumes:
+      - .:/workspace
+    environment:
+      TAXIFLOW_DRIVER_MEMORY: 8g
+      PYTHONPATH: /workspace/src
+    # Spark UI while a job runs: http://localhost:4040
+    ports:
+      - "127.0.0.1:4040:4040"

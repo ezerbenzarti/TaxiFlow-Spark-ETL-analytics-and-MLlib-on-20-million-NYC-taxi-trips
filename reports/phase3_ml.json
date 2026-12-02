@@ -1,0 +1,129 @@
+{
+  "sizes": {
+    "train": 1870423,
+    "val": 357000,
+    "test": 338244
+  },
+  "leakage_audit": {
+    "forbidden_not_in_features": true,
+    "train_max_pickup": "2024-04-30 23:59:59",
+    "val_min_pickup": "2024-05-01 00:00:02",
+    "test_min_pickup": "2024-06-01 00:00:00",
+    "temporal_order_ok": true
+  },
+  "results": {
+    "Médiane par paire de zones": {
+      "val": {
+        "mae": 5.1717,
+        "rmse": 8.7629,
+        "r2": 0.6239
+      },
+      "test": {
+        "mae": 4.8974,
+        "rmse": 8.319,
+        "r2": 0.6406
+      }
+    },
+    "Régression linéaire": {
+      "val": {
+        "mae": 4.8911,
+        "rmse": 7.742,
+        "r2": 0.7064
+      },
+      "test": {
+        "mae": 4.7405,
+        "rmse": 7.46,
+        "r2": 0.7109
+      }
+    },
+    "Gradient boosting (profondeur 8)": {
+      "val": {
+        "mae": 3.7869,
+        "rmse": 6.7352,
+        "r2": 0.7778
+      },
+      "test": {
+        "mae": 3.7551,
+        "rmse": 6.8139,
+        "r2": 0.7588
+      }
+    },
+    "Avec fuite (tarif inclus) : NON VALIDE": {
+      "val": {
+        "mae": 2.2386,
+        "rmse": 5.4636,
+        "r2": 0.8538
+      },
+      "test": {
+        "mae": 2.2506,
+        "rmse": 5.5387,
+        "r2": 0.8407
+      }
+    }
+  },
+  "gbt_grid": [
+    {
+      "maxDepth": 6,
+      "maxIter": 40,
+      "val_mae": 3.8084,
+      "val_rmse": 6.4751,
+      "val_r2": 0.7946
+    },
+    {
+      "maxDepth": 8,
+      "maxIter": 40,
+      "val_mae": 3.7869,
+      "val_rmse": 6.7352,
+      "val_r2": 0.7778
+    }
+  ],
+  "best_depth": 8,
+  "feature_importances": {
+    "pu_idx": 0.1802,
+    "do_idx": 0.2115,
+    "trip_distance": 0.4794,
+    "pickup_hour": 0.084,
+    "pickup_dow": 0.0327,
+    "is_weekend_i": 0.0113,
+    "is_airport_i": 0.0001,
+    "passenger_count_f": 0.0009
+  },
+  "test_mae_by_hour": {
+    "18": 3.71,
+    "14": 4.29,
+    "6": 4.3,
+    "7": 3.9,
+    "3": 2.7,
+    "15": 4.4,
+    "4": 4.0,
+    "22": 2.97,
+    "2": 2.43,
+    "12": 4.04,
+    "17": 4.17,
+    "9": 3.93,
+    "11": 4.03,
+    "19": 3.57,
+    "20": 3.13,
+    "8": 3.78,
+    "0": 3.17,
+    "21": 3.03,
+    "13": 4.17,
+    "16": 4.44,
+    "23": 3.22,
+    "5": 4.75,
+    "10": 3.9,
+    "1": 2.65
+  },
+  "test_mae_by_airport": {
+    "0": 3.32,
+    "1": 7.76
+  },
+  "timings_s": {
+    "prepare": 21.45,
+    "baseline_lookup": 10.74,
+    "linear_regression": 10.46,
+    "gbt_depth6": 72.06,
+    "gbt_depth8": 109.99,
+    "leaky_model": 110.62
+  }
+}

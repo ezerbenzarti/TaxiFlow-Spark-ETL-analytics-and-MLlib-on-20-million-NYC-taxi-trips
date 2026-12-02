@@ -1,0 +1,24 @@
+
+@page { size: A4; margin: 20mm 19mm; }
+:root { --ink:#1c2433; --muted:#5a6475; --accent:#2f62ae; --line:#d9dee7; --soft:#f3f5f9; }
+html { font-size: 10.5pt; } body { font-family: Cambria, Georgia, serif; color: var(--ink); line-height: 1.5; margin: 0; }
+h1,h2,h3,th,.caption,.kpi,.cover { font-family: "Segoe UI", Calibri, Arial, sans-serif; }
+h2 { font-size: 14pt; color: var(--accent); margin: 18pt 0 6pt; border-bottom: 1px solid var(--line); padding-bottom: 3pt; break-after: avoid; }
+h3 { font-size: 11.5pt; margin: 12pt 0 4pt; break-after: avoid; }
+p { margin: 0 0 7pt; text-align: justify; } ul,ol { margin: 0 0 8pt 16pt; padding: 0; } li { margin-bottom: 3pt; }
+code { font-family: Consolas, monospace; font-size: 9pt; background: var(--soft); padding: 0 2pt; border-radius: 2pt; }
+table { border-collapse: collapse; width: 100%; margin: 4pt 0 6pt; font-size: 9.3pt; break-inside: avoid; }
+th { background: var(--soft); text-align: left; font-weight: 600; } th,td { border: 1px solid var(--line); padding: 3.5pt 6pt; vertical-align: top; }
+td.n, th.n { text-align: right; font-variant-numeric: tabular-nums; } tr.best td { font-weight: 700; }
+figure { margin: 6pt 0 10pt; break-inside: avoid; text-align: center; } figure img, figure svg { max-width: 100%; }
+.caption { font-size: 8.5pt; color: var(--muted); margin-top: 3pt; text-align: center; }
+.cover { height: 245mm; display: flex; flex-direction: column; justify-content: center; break-after: page; }
+.cover .kicker { font-size: 10pt; letter-spacing: 1.5pt; color: var(--accent); font-weight: 600; text-transform: uppercase; }
+.cover h1 { font-size: 28pt; line-height: 1.15; margin: 10pt 0; } .cover .sub { font-size: 13pt; color: var(--muted); margin-bottom: 30pt; }
+.cover table { width: auto; } .cover td { border: none; padding: 2pt 14pt 2pt 0; } .cover td:first-child { color: var(--muted); }
+.kpis { display: flex; gap: 8pt; margin: 6pt 0 10pt; break-inside: avoid; }
+.kpi { flex: 1; border: 1px solid var(--line); border-radius: 5pt; padding: 7pt 9pt; }
+.kpi b { display: block; font-size: 16pt; color: var(--accent); } .kpi span { font-size: 8.5pt; color: var(--muted); }
+.note { border-left: 3pt solid var(--accent); background: var(--soft); padding: 6pt 9pt; margin: 6pt 0 9pt; font-size: 9.5pt; break-inside: avoid; }
+.toc ol { list-style: none; margin-left: 0; } .toc li { border-bottom: 1px dotted var(--line); padding: 2pt 0; }
+.pb { break-before: page; }

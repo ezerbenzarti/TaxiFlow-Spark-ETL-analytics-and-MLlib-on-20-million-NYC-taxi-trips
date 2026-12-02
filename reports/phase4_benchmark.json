@@ -1,0 +1,112 @@
+{
+  "summary_median_s": [
+    {
+      "rows": 1000000,
+      "engine": "pandas",
+      "read_s": 0.186,
+      "process_s": 0.076,
+      "total_s": 0.262
+    },
+    {
+      "rows": 1000000,
+      "engine": "spark",
+      "read_s": 1.11,
+      "process_s": 0.407,
+      "total_s": 1.517
+    },
+    {
+      "rows": 5000000,
+      "engine": "pandas",
+      "read_s": 0.434,
+      "process_s": 0.371,
+      "total_s": 0.782
+    },
+    {
+      "rows": 5000000,
+      "engine": "spark",
+      "read_s": 2.903,
+      "process_s": 0.871,
+      "total_s": 3.66
+    },
+    {
+      "rows": 10000000,
+      "engine": "pandas",
+      "read_s": 0.783,
+      "process_s": 0.966,
+      "total_s": 1.791
+    },
+    {
+      "rows": 10000000,
+      "engine": "spark",
+      "read_s": 6.081,
+      "process_s": 1.262,
+      "total_s": 7.182
+    },
+    {
+      "rows": 19467385,
+      "engine": "pandas",
+      "read_s": 0.939,
+      "process_s": 1.525,
+      "total_s": 2.523
+    },
+    {
+      "rows": 19467385,
+      "engine": "spark",
+      "read_s": 5.309,
+      "process_s": 0.904,
+      "total_s": 6.17
+    }
+  ],
+  "results_identical": {
+    "1000000": true,
+    "5000000": true,
+    "10000000": true,
+    "19467385": true
+  },
+  "cpu_count": 12,
+  "spark_master": "local[*]",
+  "spark_version": "4.0.1",
+  "pandas_version": "2.3.3",
+  "spread": [
+    {
+      "rows": 1000000,
+      "engine": "pandas",
+      "total_s": 0.014
+    },
+    {
+      "rows": 1000000,
+      "engine": "spark",
+      "total_s": 0.052
+    },
+    {
+      "rows": 5000000,
+      "engine": "pandas",
+      "total_s": 0.084
+    },
+    {
+      "rows": 5000000,
+      "engine": "spark",
+      "total_s": 0.235
+    },
+    {
+      "rows": 10000000,
+      "engine": "pandas",
+      "total_s": 0.222
+    },
+    {
+      "rows": 10000000,
+      "engine": "spark",
+      "total_s": 0.139
+    },
+    {
+      "rows": 19467385,
+      "engine": "pandas",
+      "total_s": 0.087
+    },
+    {
+      "rows": 19467385,
+      "engine": "spark",
+      "total_s": 0.126
+    }
+  ]
+}

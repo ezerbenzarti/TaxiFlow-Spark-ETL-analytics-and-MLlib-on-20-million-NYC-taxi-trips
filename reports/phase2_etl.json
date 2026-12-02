@@ -1,0 +1,66 @@
+{
+  "rows_enriched": 19467385,
+  "rows_without_zone": 0,
+  "tables": {
+    "daily_kpis": {
+      "rows": 182,
+      "match": true,
+      "max_abs_diff": 0.0,
+      "rows_written": 182,
+      "readback_rows": 182
+    },
+    "hourly_demand": {
+      "rows": 168,
+      "match": true,
+      "max_abs_diff": 0.0,
+      "rows_written": 168,
+      "readback_rows": 168
+    },
+    "zone_pickups": {
+      "rows": 258,
+      "match": true,
+      "max_abs_diff": 0.0,
+      "rows_written": 258,
+      "readback_rows": 258
+    },
+    "borough_flows": {
+      "rows": 36,
+      "match": true,
+      "max_abs_diff": 0.0,
+      "rows_written": 36,
+      "readback_rows": 36
+    },
+    "payment_tips": {
+      "rows": 120,
+      "match": true,
+      "max_abs_diff": 0.0,
+      "rows_written": 120,
+      "readback_rows": 120
+    },
+    "airport_trips": {
+      "rows": 18,
+      "match": true,
+      "max_abs_diff": 0.0,
+      "rows_written": 18,
+      "readback_rows": 18
+    },
+    "top_zones_by_borough": {
+      "rows": 16,
+      "match": true,
+      "max_abs_diff": 0.0,
+      "rows_written": 16,
+      "readback_rows": 16
+    }
+  },
+  "daily_trips_sum_equals_total": true,
+  "timings_s": {
+    "enrich": 32.82,
+    "daily_kpis": 3.48,
+    "hourly_demand": 2.84,
+    "zone_pickups": 4.18,
+    "borough_flows": 3.35,
+    "payment_tips": 3.09,
+    "airport_trips": 2.69,
+    "top_zones_by_borough": 2.48
+  }
+}
